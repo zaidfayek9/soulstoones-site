@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-site/
+dist-intro/
+*.zip
+*.log
+.DS_Store
+.env
+.env.*
+.vite/
